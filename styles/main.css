@@ -1,0 +1,179 @@
+/* HEADER ------------------------------- */
+
+.header {
+    background: #1a1a1a;
+    color: #fff;
+    padding: 20px;
+}
+
+.header__title {
+    margin: 0;
+}
+
+.header__nav {
+    margin-top: 10px;
+}
+
+.header__link {
+    color: #fff;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+.header__link--active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* HERO -------------------------------- */
+
+.hero {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hero__title {
+    font-size: 32px;
+}
+
+.hero__subtitle {
+    font-size: 18px;
+    color: #555;
+}
+
+/* PRODUCTOS --------------------------- */
+
+/* GRID general */
+.productos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Tarjetas estilo BEM */
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product-card__img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.product-card__title {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.product-card__price {
+    font-weight: bold;
+    color: #3a7;
+}
+
+.product-card__btn {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+
+.productos__search {
+    width: 80%;
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.productos__lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.producto-card {
+    width: 200px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.producto-card__img {
+    width: 100%;
+}
+
+.producto-card__title {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.producto-card__price {
+    font-weight: bold;
+}
+
+.producto-card__btn {
+    display: block;
+    margin-top: 10px;
+    background: #007bff;
+    padding: 8px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* DETALLE PRODUCTO ------------------- */
+
+.detalle {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.detalle__card {
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.detalle__img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.detalle__title {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.detalle__price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.detalle__desc {
+    margin: 10px 0;
+    color: #555;
+}
+
+.detalle__btn {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+

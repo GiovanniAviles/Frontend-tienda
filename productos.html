@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__title">Productos</h1>
+        <nav class="header__nav">
+            <a class="header__link" href="index.html">Inicio</a>
+            <a class="header__link header__link--active" href="productos.html">Productos</a>
+        </nav>
+    </header>
+
+    <main class="productos">
+        
+        <input 
+            id="searchInput"
+            class="productos__search"
+            type="text"
+            placeholder="Buscar producto..." 
+        />
+
+        <div id="productosContainer" class="productos__lista"></div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/productos.js"></script>
+</body>
+</html>
